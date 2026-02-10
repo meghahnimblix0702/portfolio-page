@@ -1,25 +1,90 @@
-body{
-
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
-    
-    display:flex;
-    
-    align-items:center;
-    
-    justify-content:center;
-    
-    height:100vh;
-    
+/* Reset some default browser styles */
+*{
     margin:0;
-    
-    background: linear-gradient(180deg,#f8fafc,#eef2ff);
-    
+    padding:0;
+    box-sizing:border-box;
+} 
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #eef2f7, #f9fbfd);
+}
+
+/* Main Portfolio Card */
+.container{
+    max-width:900px;
+    background:#ffffff;
+    margin:50px auto;
+    padding:45px;
+    border-radius:12px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.container:hover{
+    transform:translateY(-5px);
+}
+
+/* Headings */
+h1{
+    text-align:center;
+    color:#1f2d3d;
+    margin-bottom:10px;
+    letter-spacing:1px;
+}
+
+h2{
+    color:#2c3e50;
+    border-bottom:3px solid #4a90e2;
+    padding-bottom:6px;
+    margin-top:35px;
+    margin-bottom:15px;
+}
+
+h3{
+    color:#34495e;
+    margin-top:15px;
+}
+
+/* Text */
+p{
+    color:#555;
+    line-height:1.7;
+    margin-top:8px;
+}
+
+/* Lists */
+ul{
+    margin-left:20px;
+    margin-top:8px;
+}
+
+ul li{
+    margin-bottom:6px;
+    color:#444;
+}
+
+/* Job Title Highlight */
+.job-title{
+    font-weight:600;
+    font-size:18px;
+    color:#222;
+    margin-top:10px;
+}
+
+/* Mobile Responsive */
+@media(max-width:768px){
+
+    .container{
+        margin:20px;
+        padding:25px;
     }
-    
-    main{ text-align:center; padding:2rem; border-radius:1rem; box-shadow:0 6px 20px
-    
-    rgba(0,0,0,0.06); background:white; }
-    
-    h1{ margin:0 0.5rem; }
-    
-    button{ padding:.5rem 1rem; border:0; border-radius:.5rem; cursor:pointer; }
+
+    h1{
+        font-size:24px;
+    }
+
+    h2{
+        font-size:20px;
+    }
+}
