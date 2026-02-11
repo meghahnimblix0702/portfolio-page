@@ -1,71 +1,105 @@
-body {
-    font-family: 'Segoe UI', sans-serif;
-    background-color: #f4f6f8;
-    margin: 0;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-.container {
-    width: 850px;
-    margin: 40px auto;
-    background: white;
-    padding: 40px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.08);
+body{
+    background:#ececec;
+    font-family: 'Inter', sans-serif;
 }
 
-header {
-    text-align: center;
-    border-bottom: 3px solid #2c3e50;
-    padding-bottom: 15px;
-    margin-bottom: 30px;
+/* CARD */
+.portfolio{
+    width:1000px;
+    margin:40px auto;
+    background:white;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
 }
 
-h1 {
-    margin: 0;
-    color: #2c3e50;
+
+/* HEADER */
+.header{
+    background:#d2bfb1;
+    padding:60px;
 }
 
-h2 {
-    margin-top: 5px;
-    font-weight: normal;
-    color: #555;
+.header h1{
+    font-family:'Playfair Display', serif;
+    font-size:52px;
+    letter-spacing:4px;
+    color:#3e3e3e;
 }
 
-h3 {
-    color: #2c3e50;
-    border-left: 5px solid #2c3e50;
-    padding-left: 10px;
+.header p{
+    margin-top:10px;
+    letter-spacing:3px;
+    color:#555;
 }
 
-h4 {
-    margin-bottom: 5px;
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns: 35% 65%;
 }
 
-p {
-    line-height: 1.6;
+
+/* LEFT */
+.left{
+    padding:40px;
+    border-right:1.5px solid #d6c6bb;
 }
 
-ul {
-    line-height: 1.8;
+.right{
+    padding:40px;
 }
 
-.two-column {
-    display: flex;
-    gap: 40px;
+
+/* SECTIONS */
+section{
+    margin-bottom:35px;
 }
 
-.two-column div {
-    flex: 1;
+h2{
+    font-family:'Playfair Display', serif;
+    letter-spacing:3px;
+    font-size:20px;
+    margin-bottom:15px;
+    color:#444;
 }
 
-.job {
-    margin-top: 10px;
+h3{
+    margin-top:12px;
+    font-weight:600;
+    color:#333;
 }
 
-.project {
-    font-style: italic;
-    color: #555;
+span{
+    display:block;
+    margin-bottom:10px;
+    color:#666;
 }
 
-.project-block {
-    margin-bottom: 15px;
+p{
+    color:#555;
+    line-height:1.7;
+}
+
+ul{
+    margin-left:18px;
+    margin-top:8px;
+}
+
+li{
+    margin-bottom:6px;
+    color:#555;
+}
+
+
+/* PERSONAL INFO BOX */
+.info{
+    background:#faf7f5;
+    padding:20px;
+    border-left:4px solid #d2bfb1;
 }
